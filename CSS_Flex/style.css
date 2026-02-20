@@ -1,0 +1,26 @@
+h1{
+    font-size: 90px;
+   font-family: "Edu NSW ACT Cursive", cursive;
+   font-weight: 600;
+   font-style: normal;
+}
+
+
+#parent{
+    height: 500px;
+    width: 500px;
+    background-color: burlywood;
+    border:2px solid black;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.child{
+    height: 100px;
+    width: 100px;
+    background-color: brown;
+    border: 1px solid black;
+}

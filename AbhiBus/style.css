@@ -1,0 +1,140 @@
+#navbar{
+    height: 80px;
+    width: 100vw;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#logo{
+    height: 70px;
+    width: 200px;
+   
+}
+
+#options{
+    height: 70px;
+    width: 500px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.nav{
+    color: #5b626f;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+#banner{
+    height: 350px;
+    width: 100vw;
+    
+    background-image: url("https://wallpaperaccess.com/full/1628627.jpg");
+    display: flex;
+    background-position: center;
+
+    align-items: center;
+    justify-content: center;
+}
+
+#booking-info{
+    height: 200px;
+    width: 70%;
+   /* From https://css.glass */
+background: rgba(255, 255, 255, 0.04);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(7.7px);
+-webkit-backdrop-filter: blur(7.7px);
+border: 1px solid rgba(255, 255, 255, 0.3);
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 10px;
+
+}
+
+
+select{
+    height: 40px;
+    width: 150px;
+    border-radius: 5px;
+    border: none;
+    background-color: #f0f0f0;
+    font-size: 16px;
+    padding: 5px;
+}
+
+button{
+    height: 40px;
+    width: 100px;
+    border-radius: 5px;
+    border: none;
+    background-color: #cf2e33;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+h2{
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 150px;
+    font-weight: normal;
+}
+
+#offers{
+    height: 200px;
+    
+    width: 80vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.ads{
+    height: 180px;
+    width: 280px;
+   
+}
+
+.ads{
+    background-image: url("https://static.abhibus.com/offerbanners/Jul2025/10/1752154491-SBIcc(720x360).webp");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+#info{
+    height: 400px;
+    width: 84vw;
+    
+    margin: auto ;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+
+#content{
+    height: 80%;
+    width: 45%;
+    
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   font-size: 14px;
+}
+
+#content-image{
+    height: 80%;
+    width:45%;
+   
+    background-image: url("https://static.abhibus.com/web/last-hour-ticket-booking.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}

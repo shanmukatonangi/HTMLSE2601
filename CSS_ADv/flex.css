@@ -1,0 +1,30 @@
+#parent{
+    height: 400px;
+    width: 400px;
+    background-color: yellow;
+    display: flex;
+    flex-direction: row;
+    
+    align-items: center;
+    flex-wrap: wrap;
+
+
+}
+
+
+.child{
+    height: 150px;
+    width: 150px;
+    background-color: red;
+    border: 1px solid black;
+}
+
+
+#c1{
+    flex-grow: 1;
+
+}
+
+#c2{
+    flex-grow: 2;
+}
